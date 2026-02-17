@@ -1,0 +1,32 @@
+:root {
+  --bg-base: #0b1020;
+  --bg-soft: #141b2f;
+  --surface: rgba(17, 26, 46, 0.75);
+  --surface-strong: #1a2440;
+  --text-main: #edf2ff;
+  --text-soft: #9eabc8;
+  --line: rgba(143, 164, 209, 0.2);
+  --brand: #46c2ff;
+  --brand-strong: #2c9ed6;
+  --accent: #7ee081;
+  --accent-soft: rgba(126, 224, 129, 0.14);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+
+  --shadow-soft: 0 12px 34px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 10px 24px rgba(0, 0, 0, 0.28);
+
+  --container: 1120px;
+
+  --font-title: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+}
